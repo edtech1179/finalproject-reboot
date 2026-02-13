@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Glassmorphism Utilities */
+.glass-panel {
+  @apply bg-white/10 backdrop-blur-lg border border-white/20 shadow-xl;
+}
+
+.glass-card {
+  @apply bg-white/5 backdrop-blur-md border border-white/10 rounded-xl transition-all duration-300 hover:bg-white/10;
+}
+
+.glass-input {
+  @apply bg-white/5 border border-white/10 rounded-lg px-4 py-2 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500/50 transition-all;
+}
+
+.glass-button {
+  @apply bg-blue-600/80 hover:bg-blue-600 text-white font-medium py-2 px-6 rounded-lg backdrop-blur-sm transition-all shadow-lg hover:shadow-blue-500/30;
+}
+
+body {
+  @apply bg-gray-900 text-white min-h-screen;
+  background: radial-gradient(circle at top left, #1e3a8a, #0f172a);
+}
